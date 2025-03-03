@@ -34,4 +34,4 @@ I am always open to new opportunities, collaboration on innovative projects, or 
 ---
 
 
-- 📫 How to reach me: shrutshah934@gmail.com , [LinkedIn](https://www.linkedin.com/in/shrut-shah/) 
+- 📫 How to reach me: shrutshah934@gmail.com 
