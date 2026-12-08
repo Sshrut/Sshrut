@@ -1,37 +1,51 @@
-### Hi there 👋, I am Shrut Shah
+# Hi, I'm Shrut Shah
 
-I am a Software Engineer with hands-on experience in backend development, cloud engineering, and machine learning, utilizing a diverse tech stack that includes Java, Python, and AWS. I’m passionate about building scalable applications, optimizing workflows, and working on cloud-native solutions.
-- 🌐 **Previous Roles**: Experience across software engineering, cloud role, and data science projects
-- 📚 **Education**: M.S. in Computer Science - California State University, Sacramento
-  
-### 💼 **Current Work**  
-Building a RAG application with LangChain and ChromaDB to automate medical document classification, including a secure GPT assistant with role-based access control and a high-throughput async system processing 1000+ medical documents per hour.
+**Software Engineer | Backend Systems | AI/ML Engineering | LLM Infrastructure**
 
-### 🌱 What I’m Learning
+I'm a Software Engineer focused on building reliable, scalable software and AI-powered systems. My interests span backend architecture, asynchronous processing, distributed computing, cloud infrastructure, and machine learning systems.
 
-- Advanced best practices in **Cloud Engineering** and **DevOps** to drive efficient cloud solutions.
-- Expanding my knowledge in **Machine Learning** and **Deep Learning** frameworks, with a focus on applied AI.
+Currently, I work at the University of Pittsburgh's Computational Pathology and AI Center of Excellence (CPACE), developing AI-powered applications and engineering infrastructure for computational pathology and machine learning workloads.
 
-### 💡 Projects and Interests
+## Engineering Interests
 
-I'm constantly exploring projects that integrate my skills in software engineering, machine learning, and cloud deployment. Some recent highlights include:
-
-- **Automated Task Scheduling**: An NLP-driven task scheduler that automates due date extraction and scheduling.
-- **CI/CD Pipeline for Container Deployment**: Created a full CI/CD pipeline on AWS, enabling seamless automated deployment using CodePipeline, CodeBuild, and ECS.
-- **Data Visualization Dashboards**: Developed an interactive dashboard for visualizing complex text alignments and similarity metrics.
-
-### 🛠️ Skills
-
-**Programming**: Java, Python, C, C++, JavaScript  
-**Cloud Platforms**: AWS (Certified Solutions Architect & Developer), Azure, Heroku  
-**Database Management**: MySQL, PostgreSQL, MongoDB  
-**Frameworks & Tools**: Django, Flask, ReactJS, Node.js, Terraform, Docker 
-
-### 🤝 Let's Collaborate!
-
-I am always open to new opportunities, collaboration on innovative projects, or exchanging ideas with like-minded professionals. Feel free to reach out if you’re interested in working together or discussing the latest in software engineering, cloud solutions, and **Machine Learning** & **AI**!
-
----
+- Backend engineering and system design
+- Asynchronous and distributed computing
+- LLM inference, serving, and performance optimization
+- AI agents, retrieval-augmented generation, and LLM evaluation
+- GPU computing and ML infrastructure
+- Cloud architecture, observability, and CI/CD
 
 
-- 📫 How to reach me: shrutshah934@gmail.com 
+## Technical Stack
+
+| Area | Technologies |
+|---|---|
+| Languages | Python, JavaScript, Java, SQL, C/C++ |
+| Backend | FastAPI, Flask, asyncio, Celery, REST APIs, WebSockets, SSE |
+| AI/ML | PyTorch, TensorFlow, Transformers, LangChain, LangGraph, RAG, Opik |
+| LLM Systems | vLLM, Ollama, CUDA, KV caching, batching, tensor parallelism |
+| Databases | PostgreSQL, MySQL, MongoDB, Redis |
+| Infrastructure | AWS, Azure, Docker, Kubernetes, Terraform, Slurm, Linux |
+| DevOps | Git, GitHub Actions, CI/CD, pytest |
+
+## Currently Exploring
+
+- LLM fine-tuning and training optimization
+- Distributed systems and GPU performance engineering
+- Efficient and reliable AI infrastructure
+
+## Education
+
+- M.S. in Computer Science — California State University, Sacramento
+- B.E. in Computer Engineering — Gujarat Technological University
+
+## Certifications
+
+- AWS Certified Solutions Architect – Associate
+- AWS Certified Developer – Associate
+
+## Let's Collaborate
+
+Always up for new AI/ML projects, interesting engineering challenges, and open-source collaborations.
+
+Have an interesting idea or a project in mind? Feel free to reach out — I'd love to connect and build something together!
